@@ -26,6 +26,7 @@ const T = {
     roster: 'Record',
     emailQq: 'Email (QQ)',
     affiliation: 'Affiliation',
+    source: 'Source ↗',
   },
   zh: {
     navAbout: '关于',
@@ -44,11 +45,13 @@ const T = {
     roster: '公示记录',
     emailQq: '邮箱 (QQ)',
     affiliation: '院校',
+    source: '源码 ↗',
   },
 };
 
 let data = null;
-let lang = safeGet(STORAGE_LANG, 'zh');
+const _urlLang = new URLSearchParams(window.location.search).get('lang');
+let lang = (_urlLang === 'en' || _urlLang === 'zh') ? _urlLang : safeGet(STORAGE_LANG, 'zh');
 let theme = safeGet(STORAGE_THEME, 'light');
 let portraitIdx = 0;
 
@@ -68,6 +71,8 @@ function applyChrome() {
   document.getElementById('brand-name').textContent = lang === 'en' ? p.nameEn : p.nameZh;
   document.title = lang === 'en' ? p.nameEn : `${p.nameZh} · ${p.nameEn}`;
   document.getElementById('footer-copy').textContent = lang === 'en' ? `© 2026 ${p.nameEn}` : `© 2026 ${p.nameZh}`;
+  const srcEl = document.getElementById('footer-source');
+  if (srcEl) srcEl.textContent = t('source');
   document.getElementById('nav-links').innerHTML = [
     ['#about', t('navAbout')],
     ['#foundations', t('navFoundations')],
@@ -95,9 +100,10 @@ function render() {
     const summary = lang === 'en' ? f.summaryEn : f.summaryZh;
     const source = lang === 'en' ? f.sourceEn : f.sourceZh;
     const liveLbl = lang === 'en' ? f.liveLabelEn : f.liveLabelZh;
+    const liveUrl = `${f.live}${f.live.includes('?') ? '&' : '?'}lang=${lang}`;
     const num = String(f.order).padStart(2, '0');
     return `<article id="repo-${esc(f.id)}" class="showcase-row">
-      <a class="row-media" href="${esc(f.live)}" target="_blank" rel="noopener" aria-label="${esc(title)}">
+      <a class="row-media" href="${esc(liveUrl)}" target="_blank" rel="noopener" aria-label="${esc(title)}">
         <img src="${esc(f.preview)}" alt="${esc(title)}" loading="lazy" />
       </a>
       <div class="row-body">
@@ -111,7 +117,7 @@ function render() {
         <p class="row-source">${esc(source)}</p>
         <p class="row-desc">${esc(summary)}</p>
         <div class="row-actions">
-          <a class="card-btn accent" href="${esc(f.live)}" target="_blank" rel="noopener">${esc(liveLbl)} ↗</a>
+          <a class="card-btn accent" href="${esc(liveUrl)}" target="_blank" rel="noopener">${esc(liveLbl)} ↗</a>
           <a class="card-btn" href="${esc(f.repo)}" target="_blank" rel="noopener">${t('code')}</a>
         </div>
       </div>
