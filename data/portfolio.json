@@ -24,7 +24,7 @@
   },
   "foundations": [
     {
-      "id": "mathnote",
+      "id": "mathematical-physics-map",
       "order": 1,
       "symbol": "∮",
       "shortEn": "Complex & PDEs",
@@ -36,9 +36,9 @@
       "sourceZh": "梁昆淼《数学物理方法》(第四版) · Ahlfors · Arfken & Weber",
       "summaryEn": "28 complex-analysis nodes, 5 synthesis threads, and 10 nuclear PDE bridges (Helmholtz, Bessel J₀/K₀, Legendre/Y_lm, Green's kernel, reactor transfer function G₀(s), Bateman resolvent) verified numerically.",
       "summaryZh": "28 个复变概念、5 篇跨章主线与 10 篇核工程数理方程桥接（亥姆霍兹曲率、贝塞尔通量、球谐输运、扩散格林核、反应堆传递函数与矩阵指数），配依赖图谱与数值校验。",
-      "repo": "https://github.com/Zephyr-zzf27/mathnote",
-      "live": "https://zephyr-zzf27.github.io/mathnote/",
-      "preview": "./assets/previews/mathnote.jpg",
+      "repo": "https://github.com/Zephyr-zzf27/mathematical-physics-map",
+      "live": "https://zephyr-zzf27.github.io/mathematical-physics-map/",
+      "preview": "./assets/previews/mathematical-physics-map.jpg",
       "liveLabelEn": "Atlas",
       "liveLabelZh": "在线图谱"
     },
