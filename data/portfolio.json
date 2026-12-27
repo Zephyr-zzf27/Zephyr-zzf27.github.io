@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "profile": {
+    "nameEn": "Zefeng Zhang",
+    "nameZh": "张泽峰",
+    "handle": "Zephyr-zzf27",
+    "email": "3526575431@qq.com",
+    "github": "https://github.com/Zephyr-zzf27",
+    "site": "https://zephyr-zzf27.github.io/",
+    "bioEn": "Does failure condemn one forever — who redeems a falling soul?",
+    "bioZh": "难道失败就永远翻不了身，谁来挽救坠落的灵魂",
+    "portraits": [
+      { "src": "./assets/avatar.jpg", "label": "HEU" },
+      { "src": "./assets/portrait-tibet.jpg", "label": "Tibet" }
+    ]
+  },
+  "education": {
+    "schoolEn": "Harbin Engineering University",
+    "schoolZh": "哈尔滨工程大学",
+    "detailEn": "B.Eng. in Nuclear Engineering and Nuclear Technology · College of Nuclear Science and Technology",
+    "detailZh": "核科学与技术学院 · 核工程与核技术（本科）",
+    "periodEn": "2025 – Present",
+    "periodZh": "2025 级本科在读"
+  },
+  "foundations": [
+    {
+      "id": "mathnote",
+      "order": 1,
+      "symbol": "∮",
+      "shortEn": "Complex & PDEs",
+      "shortZh": "复变与数理方程",
+      "metric": "44 Notes · 249 Edges · 11 Tests",
+      "titleEn": "Complex Analysis & Mathematical Methods of Physics",
+      "titleZh": "复变函数与核工程数理方程",
+      "sourceEn": "梁昆淼《数学物理方法》(4th Ed.) · Ahlfors · Arfken & Weber",
+      "sourceZh": "梁昆淼《数学物理方法》(第四版) · Ahlfors · Arfken & Weber",
+      "summaryEn": "28 complex-analysis nodes, 5 synthesis threads, and 10 nuclear PDE bridges (Helmholtz, Bessel J₀/K₀, Legendre/Y_lm, Green's kernel, reactor transfer function G₀(s), Bateman resolvent) verified numerically.",
+      "summaryZh": "28 个复变概念、5 篇跨章主线与 10 篇核工程数理方程桥接（亥姆霍兹曲率、贝塞尔通量、球谐输运、扩散格林核、反应堆传递函数与矩阵指数），配依赖图谱与数值校验。",
+      "repo": "https://github.com/Zephyr-zzf27/mathnote",
+      "live": "https://zephyr-zzf27.github.io/mathnote/",
+      "preview": "./assets/previews/mathnote.jpg",
+      "liveLabelEn": "Atlas",
+      "liveLabelZh": "在线图谱"
+    },
+    {
+      "id": "reactor-physics-atlas",
+      "order": 2,
+      "symbol": "∇²",
+      "shortEn": "Reactor Physics",
+      "shortZh": "反应堆物理分析",
+      "metric": "18 Ch. · 5 Solvers · 21 Tests",
+      "titleEn": "Nuclear Reactor Physics & Core Solvers",
+      "titleZh": "核反应堆物理分析与堆芯求解器",
+      "sourceEn": "谢仲生《核反应堆物理分析》(4th Ed.) · Lamarsh · Duderstadt & Hamilton · Keepin (1965)",
+      "sourceZh": "谢仲生《核反应堆物理分析》(第四版) · Lamarsh · Duderstadt & Hamilton · Keepin (1965)",
+      "summaryEn": "18 chapters from SEMF and Bateman chains to two-group reflected diffusion, 6-group stiff point kinetics, and ¹³⁵I/¹³⁵Xe dead-time transients, paired with from-scratch SciPy solvers and a 2D two-group workbench.",
+      "summaryZh": "18 章完整推导（结合能、Bateman 衰变、两群反射层扩散、6 组缓发动力学与 ¹³⁵Xe 停堆死时间），从零实现 5 套 SciPy 数值求解器与二维两群临界工作台。",
+      "repo": "https://github.com/Zephyr-zzf27/reactor-physics-atlas",
+      "live": "https://zephyr-zzf27.github.io/reactor-physics-atlas/",
+      "preview": "./assets/previews/reactor-physics-atlas.jpg",
+      "liveLabelEn": "Workbench",
+      "liveLabelZh": "堆芯工作台"
+    },
+    {
+      "id": "neutron-montecarlo-lab",
+      "order": 3,
+      "symbol": "Ω",
+      "shortEn": "Monte Carlo",
+      "shortZh": "蒙特卡罗输运",
+      "metric": "LA-13511 · 8 Notes · 19 Tests",
+      "titleEn": "Monte Carlo Neutron Transport & Criticality",
+      "titleZh": "蒙特卡罗中子输运与临界计算",
+      "sourceEn": "Lewis & Miller · Lux & Koblinger · Los Alamos LA-13511 (Sood et al., 2003) · OpenMC",
+      "sourceZh": "Lewis & Miller · Lux & Koblinger · Los Alamos LA-13511 (2003) · OpenMC",
+      "summaryEn": "From-scratch Python/NumPy k-eigenvalue transport with CSG pin-lattice ray tracing, Shannon entropy H_src convergence, and implicit capture, verified within 1σ of Los Alamos LA-13511 bare slab/sphere critical benchmarks.",
+      "summaryZh": "纯 Python/NumPy 蒙特卡罗临界程序，实现非均匀栅元 CSG 射线追踪、香农熵源收敛与隐式俘获降方差，1σ 内复现洛斯阿拉莫斯 LA-13511 裸平板与裸球解析基准。",
+      "repo": "https://github.com/Zephyr-zzf27/neutron-montecarlo-lab",
+      "live": "https://zephyr-zzf27.github.io/neutron-montecarlo-lab/",
+      "preview": "./assets/previews/neutron-montecarlo-lab.jpg",
+      "liveLabelEn": "Simulator",
+      "liveLabelZh": "输运仿真"
+    },
+    {
+      "id": "pwr-thermohydraulics-sim",
+      "order": 4,
+      "symbol": "∂T",
+      "shortEn": "Thermal-Hydraulics",
+      "shortZh": "压水堆热工分析",
+      "metric": "HPR1000 · W-3 DNBR · 21 Tests",
+      "titleEn": "PWR Thermal-Hydraulics & Core Safety",
+      "titleZh": "压水堆热工水力与堆芯安全分析",
+      "sourceEn": "于平安《核反应堆热工分析》(3rd Ed.) · Todreas & Kazimi · IAPWS-IF97 · Tong (1967) W-3 · 10 CFR 50.46",
+      "sourceZh": "于平安《核反应堆热工分析》(第三版) · Todreas & Kazimi · IAPWS-IF97 · Tong W-3 · 10 CFR 50.46",
+      "summaryEn": "Coupled HPR1000-class subchannel solver integrating Fink (2000) UO₂ conduction, Dittus-Boelter & Thom boiling, W-3 CHF (MDNBR = 2.607 at z/H = 0.70), and RCP coastdown LOFA/SCRAM decay-heat transients.",
+      "summaryZh": "耦合华龙一号级单通道热工模型：Fink (2000) UO₂ 变物性导热、Dittus-Boelter/Thom 沸腾、W-3 临界热流密度（MDNBR = 2.607）及主泵惰转失流与紧急停堆瞬态。",
+      "repo": "https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim",
+      "live": "https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/",
+      "preview": "./assets/previews/pwr-thermohydraulics-sim.jpg",
+      "liveLabelEn": "Analysis",
+      "liveLabelZh": "热工分析台"
+    },
+    {
+      "id": "radiation-shielding-kit",
+      "order": 5,
+      "symbol": "μ",
+      "shortEn": "Shielding & Optics",
+      "shortZh": "辐射屏蔽与探测",
+      "metric": "NIST XCOM · ICRP-74 · 21 Tests",
+      "titleEn": "Radiation Shielding, Cherenkov Optics & Dosimetry",
+      "titleZh": "辐射屏蔽、切伦科夫光学与剂量学",
+      "sourceEn": "Knoll (4th Ed.) · Shultis & Faw · NIST XCOM · ANSI/ANS-6.4.3 · ICRP-74 · GB 18871-2002",
+      "sourceZh": "Knoll (第四版) · Shultis & Faw · NIST XCOM · ANSI/ANS-6.4.3 · ICRP-74 · GB 18871-2002",
+      "summaryEn": "Multi-layer photon/neutron shielding with K-edge-resolved NIST XCOM tables and Taylor/Broder buildup factors, Frank-Tamm Cherenkov threshold/spectrum solver, and PWR ¹⁶N & spent-fuel cask shielding analysis.",
+      "summaryZh": "基于 NIST XCOM 光子截面与 Taylor/Broder 累积因子的多层屏蔽求解器、Frank-Tamm 切伦科夫阈值与光谱计算，以及压水堆 ¹⁶N 主屏蔽与乏燃料贮存容器分析。",
+      "repo": "https://github.com/Zephyr-zzf27/radiation-shielding-kit",
+      "live": "https://zephyr-zzf27.github.io/radiation-shielding-kit/",
+      "preview": "./assets/previews/radiation-shielding-kit.jpg",
+      "liveLabelEn": "Workbench",
+      "liveLabelZh": "屏蔽计算台"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026.07",
+      "kind": "cert",
+      "cert": "./assets/cert-nuclear-x-2026.jpg",
+      "titleEn": "First Prize, 5th Heilongjiang University \"Nuclear + X\" Creative Competition",
+      "titleZh": "第五届黑龙江省高校学生课外“核+X”创意大赛 · 一等奖",
+      "detailEn": "Heilongjiang Nuclear Society · Work: 《机骸魔王：最后的净化》 · Team: Haotian Luo, Taisheng Man, Fengkai Zhang, Zefeng Zhang · Advisor: Huilan Liu · Cert. 2026070001",
+      "detailZh": "黑龙江省核学会 · 作品《机骸魔王：最后的净化》 · 成员：罗浩田、满泰声、张峰凯、张泽峰 · 指导教师：刘辉兰 · 证书编号 2026070001"
+    },
+    {
+      "date": "CMC",
+      "kind": "roster",
+      "cert": "./assets/cert-cmc-roster.png",
+      "titleEn": "Third Prize, Chinese Mathematics Competitions (CMC)",
+      "titleZh": "全国大学生数学竞赛（CMC）· 三等奖",
+      "detailEn": "Harbin Engineering University · Nuclear Engineering and Nuclear Technology (2025 Cohort) · Official Roster #2191",
+      "detailZh": "哈尔滨工程大学 · 核工程与核技术（2025 级） · 公示序号 2191"
+    }
+  ]
+}

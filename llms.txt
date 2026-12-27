@@ -1,0 +1,20 @@
+# Zefeng Zhang (张泽峰 · Zephyr-zzf27)
+
+B.Eng. student in Nuclear Engineering and Nuclear Technology (2025 cohort), College of Nuclear Science and Technology, Harbin Engineering University.
+
+- Website: https://zephyr-zzf27.github.io/
+- GitHub: https://github.com/Zephyr-zzf27
+- Email: 3526575431@qq.com
+
+## Foundations & Repositories
+
+1. [mathnote](https://github.com/Zephyr-zzf27/mathnote) — Complex Analysis & Mathematical Methods of Nuclear Physics (梁昆淼《数学物理方法》, Ahlfors, Arfken; 44 nodes, 249 edges, 11 SciPy verification tests). Live: https://zephyr-zzf27.github.io/mathnote/
+2. [reactor-physics-atlas](https://github.com/Zephyr-zzf27/reactor-physics-atlas) — Nuclear Reactor Physics & Core Solvers (谢仲生《核反应堆物理分析》, Lamarsh, Duderstadt & Hamilton, Keepin 1965; 18 chapters, 5 solvers, 21 tests). Live: https://zephyr-zzf27.github.io/reactor-physics-atlas/
+3. [neutron-montecarlo-lab](https://github.com/Zephyr-zzf27/neutron-montecarlo-lab) — Monte Carlo Neutron Transport & Criticality (Lewis & Miller, Lux & Koblinger, Los Alamos LA-13511, OpenMC; 8 monographs, 19 tests). Live: https://zephyr-zzf27.github.io/neutron-montecarlo-lab/
+4. [pwr-thermohydraulics-sim](https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim) — PWR Thermal-Hydraulics & Core Safety (于平安《核反应堆热工分析》, Todreas & Kazimi, IAPWS-IF97, Tong W-3, 10 CFR 50.46; 8 chapters, 21 tests). Live: https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/
+5. [radiation-shielding-kit](https://github.com/Zephyr-zzf27/radiation-shielding-kit) — Radiation Shielding, Cherenkov Optics & Dosimetry (Knoll, Shultis & Faw, NIST XCOM, ANSI/ANS-6.4.3, ICRP-74, GB 18871-2002; 7 chapters, 21 tests). Live: https://zephyr-zzf27.github.io/radiation-shielding-kit/
+
+## Awards
+
+- First Prize, 5th Heilongjiang University "Nuclear + X" Creative Competition (July 2026, Cert. 2026070001).
+- Third Prize, Chinese Mathematics Competitions (CMC), Harbin Engineering University (Roster #2191).
