@@ -48,12 +48,12 @@ def render_arch(theme="light"):
     ]
 
     flagships = [
-        (82,  22, 412, 74, "FLAGSHIP I · ANL-7416 INTERNATIONAL BENCHMARK",
+        (82,  22, 412, 74, "W1 · ANL-7416 BENCHMARK",
          "iaea-3d-benchmark-solver",
          "IAEA-2D +2.68 pcm (0.123% RMS) · IAEA-3D +4.68 pcm · Adjoint", blue, blue_soft),
-        (546, 22, 412, 74, "FLAGSHIP II · HEU MARINE INTEGRAL PWR TWIN",
+        (546, 22, 412, 74, "W2 · MARINE INTEGRAL PWR",
          "marine-smr-digital-twin",
-         "Rolling J₀(θ₀) & 2ω_r · Crash Astern · Typhoon SBO MDNBR > 1.3", terra, terra_soft),
+         "Rolling J₀(θ₀) & 2ω_r · Crash Astern · SBO MDNBR > 1.30", terra, terra_soft),
     ]
 
     parts = []

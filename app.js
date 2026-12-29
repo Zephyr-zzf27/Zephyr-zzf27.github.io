@@ -10,31 +10,26 @@ function safeSet(key, val) {
 
 const T = {
   en: {
-    navAbout: 'About',
-    navWorks: 'Research Works',
-    navFoundations: 'Closed-Loop Spine',
+    navWorks: 'Works',
+    navFoundations: 'Foundations',
     navBenchmarks: 'Benchmarks',
     navAwards: 'Awards',
     navContact: 'Contact',
     secEducation: 'Education',
-    secWorks: 'Flagship Research & Engineering Works',
-    secFoundations: 'Closed-Loop Nuclear Engineering Architecture',
-    secBenchmarks: 'International Benchmark Verification Ledger',
-    secAwards: 'Awards & Credentials',
+    secWorks: 'Selected Works',
+    secFoundations: 'Foundations',
+    secBenchmarks: 'Benchmarks',
+    secAwards: 'Awards',
     secContact: 'Contact',
-    thBench: 'Standard / Benchmark',
-    thRef: 'Published Reference',
-    thSolver: 'Solver Result',
-    thMargin: 'Verification',
-    thRepo: 'Repository',
-    statRepos: 'Open-Source Repositories',
-    statTests: 'Verified Unit Tests',
-    statNotes: 'Bilingual Monographs (EN/ZH)',
-    statBench: 'International Benchmarks',
+    thBench: 'Benchmark',
+    thRef: 'Reference',
+    thSolver: 'Computed',
+    thMargin: 'Residual',
+    thRepo: 'Source',
     copied: 'Copied',
     copy: 'copy',
     code: 'GitHub',
-    notes: 'Monograph',
+    notes: 'Notes',
     cert: 'Certificate',
     roster: 'Record',
     emailQq: 'Email (QQ)',
@@ -42,31 +37,26 @@ const T = {
     source: 'Source ↗',
   },
   zh: {
-    navAbout: '关于',
-    navWorks: '代表性作品',
+    navWorks: '代表作品',
     navFoundations: '知识体系',
     navBenchmarks: '基准校验',
-    navAwards: '获奖',
-    navContact: '联系',
+    navAwards: '获奖经历',
+    navContact: '联系方式',
     secEducation: '教育背景',
-    secWorks: '代表性科研与工程作品',
+    secWorks: '代表作品',
     secFoundations: '知识体系',
-    secBenchmarks: '国际标准基准与数值校验清单',
+    secBenchmarks: '基准校验',
     secAwards: '获奖经历',
     secContact: '联系方式',
-    thBench: '国际基准 / 物理标准',
-    thRef: '权威参考值',
-    thSolver: '实测求解结果',
-    thMargin: '误差 / 校验结论',
-    thRepo: '源码验证',
-    statRepos: '开源核工程仓库',
-    statTests: '自动化物理单元测试',
-    statNotes: '中英双语硬核专论',
-    statBench: '国际标准基准校验',
+    thBench: '标准基准',
+    thRef: '参考值',
+    thSolver: '求解结果',
+    thMargin: '偏差',
+    thRepo: '源码',
     copied: '已复制',
     copy: '复制',
-    code: '源码仓库',
-    notes: '技术专论',
+    code: '仓库',
+    notes: '专论',
     cert: '查看证书',
     roster: '公示记录',
     emailQq: '邮箱 (QQ)',
@@ -105,7 +95,7 @@ function applyChrome() {
   document.getElementById('lang-btn').textContent = lang === 'en' ? '中文' : 'EN';
   const p = data.profile;
   document.getElementById('brand-name').textContent = lang === 'en' ? p.nameEn : p.nameZh;
-  document.title = lang === 'en' ? `${p.nameEn} · Computational Nuclear Engineering` : `${p.nameZh} · ${p.nameEn}`;
+  document.title = lang === 'en' ? p.nameEn : `${p.nameZh} · ${p.nameEn}`;
   document.getElementById('footer-copy').textContent = lang === 'en' ? `© 2026 ${p.nameEn}` : `© 2026 ${p.nameZh}`;
   const srcEl = document.getElementById('footer-source');
   if (srcEl) srcEl.textContent = t('source');
@@ -122,36 +112,32 @@ function render() {
   applyChrome();
   const p = data.profile;
   const ed = data.education;
-  const st = data.stats;
   const primaryName = lang === 'en' ? p.nameEn : p.nameZh;
   const altName = lang === 'en' ? p.nameZh : p.nameEn;
   const portraits = p.portraits;
   const curPortrait = portraits[portraitIdx % portraits.length];
 
-  const flagshipHtml = data.flagships.map((w) => {
+  const worksHtml = data.flagships.map((w) => {
     const title = lang === 'en' ? w.titleEn : w.titleZh;
-    const tag = lang === 'en' ? w.tagEn : w.tagZh;
     const source = lang === 'en' ? w.sourceEn : w.sourceZh;
     const summary = lang === 'en' ? w.summaryEn : w.summaryZh;
     const liveLbl = lang === 'en' ? w.liveLabelEn : w.liveLabelZh;
     const liveUrl = withLang(w.live);
     const notesUrl = `${w.repo}/tree/main/${lang === 'zh' ? 'notes-zh' : 'notes'}`;
-    const kpis = (lang === 'en' ? w.kpisEn : w.kpisZh)
-      .map((k, idx) => `<span class="kpi-pill ${idx === 0 ? 'good' : ''}">${esc(k)}</span>`)
-      .join('');
-    return `<article class="flagship-card">
-      <a class="flagship-media" href="${esc(liveUrl)}" target="_blank" rel="noopener" aria-label="${esc(title)}">
+    return `<article id="work-${esc(w.id)}" class="showcase-row work-row">
+      <a class="row-media" href="${esc(liveUrl)}" target="_blank" rel="noopener" aria-label="${esc(title)}">
         <img src="${esc(w.preview)}" alt="${esc(title)}" loading="lazy" />
-        <span class="flagship-tag">${esc(tag)}</span>
       </a>
-      <div class="flagship-body">
-        <div class="flagship-head">
-          <h3 class="flagship-title">${esc(title)}</h3>
-          <span class="flagship-repo-id">${esc(w.id)}</span>
+      <div class="row-body">
+        <div class="row-top">
+          <div class="row-title-group">
+            <span class="row-glyph">${esc(w.code)}</span>
+            <h3 class="row-title">${esc(title)}</h3>
+          </div>
+          <span class="row-metric">${esc(w.metric)}</span>
         </div>
-        <p class="flagship-source">${esc(source)}</p>
-        <p class="flagship-desc">${esc(summary)}</p>
-        <div class="kpi-pills">${kpis}</div>
+        <p class="row-source">${esc(source)}</p>
+        <p class="row-desc">${esc(summary)}</p>
         <div class="row-actions">
           <a class="card-btn accent" href="${esc(liveUrl)}" target="_blank" rel="noopener">${esc(liveLbl)} ↗</a>
           <a class="card-btn" href="${esc(w.repo)}" target="_blank" rel="noopener">${t('code')}</a>
@@ -252,30 +238,24 @@ function render() {
           <span class="edu-period">${esc(lang === 'en' ? ed.periodEn : ed.periodZh)}</span>
         </div>
       </div>
-      <div class="stats-strip">
-        <div class="stat-cell"><span class="stat-val">${esc(st.repos)}</span><span class="stat-lbl">${t('statRepos')}</span></div>
-        <div class="stat-cell"><span class="stat-val">${esc(st.tests)}</span><span class="stat-lbl">${t('statTests')}</span></div>
-        <div class="stat-cell"><span class="stat-val">${esc(st.notes)}</span><span class="stat-lbl">${t('statNotes')}</span></div>
-        <div class="stat-cell"><span class="stat-val">${esc(st.benchmarks)}</span><span class="stat-lbl">${t('statBench')}</span></div>
-      </div>
     </section>
 
     <section id="works" class="section">
       <div class="section-head">
         <h2>${t('secWorks')}</h2>
-        <span class="section-count">04</span>
+        <span class="section-count">02</span>
       </div>
-      <div class="flagship-grid">${flagshipHtml}</div>
+      <div class="showcase-list">${worksHtml}</div>
     </section>
 
     <section id="foundations" class="section">
       <div class="section-head">
         <h2>${t('secFoundations')}</h2>
-        <span class="section-count">01 → 07 → 01</span>
+        <span class="section-count">01 → 07</span>
       </div>
       <div class="arch-plate-card">
-        <img id="arch-plate-img" src="${archSrc}" alt="Nuclear Engineering Closed-Loop Architecture" />
-        <nav class="spine-rail" aria-label="Closed-loop curriculum progression">${spineHtml}</nav>
+        <img id="arch-plate-img" src="${archSrc}" alt="Closed-Loop Nuclear Engineering Architecture" />
+        <nav class="spine-rail" aria-label="Curriculum progression">${spineHtml}</nav>
       </div>
       <div class="showcase-list">${rowsHtml}</div>
     </section>
@@ -283,7 +263,7 @@ function render() {
     <section id="benchmarks" class="section">
       <div class="section-head">
         <h2>${t('secBenchmarks')}</h2>
-        <span class="section-count">${data.benchmarks.length} VERIFIED</span>
+        <span class="section-count">${data.benchmarks.length}</span>
       </div>
       <div class="table-wrap">
         <table class="bench-table">
