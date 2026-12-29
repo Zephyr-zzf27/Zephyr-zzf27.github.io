@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zephyr-zzf27.github.io/</loc><priority>1.0</priority></url>
-  <url><loc>https://zephyr-zzf27.github.io/reactor-physics-atlas/</loc><priority>0.9</priority></url>
-  <url><loc>https://zephyr-zzf27.github.io/neutron-montecarlo-lab/</loc><priority>0.9</priority></url>
-  <url><loc>https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/</loc><priority>0.9</priority></url>
-  <url><loc>https://zephyr-zzf27.github.io/radiation-shielding-kit/</loc><priority>0.9</priority></url>
-  <url><loc>https://zephyr-zzf27.github.io/mathematical-physics-map/</loc><priority>0.9</priority></url>
+  <url><loc>https://zephyr-zzf27.github.io/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/iaea-3d-benchmark-solver/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/marine-smr-digital-twin/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/mathematical-physics-map/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/nuclear-physics-data/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/reactor-physics-atlas/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/neutron-montecarlo-lab/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/radiation-shielding-kit/</loc></url>
+  <url><loc>https://zephyr-zzf27.github.io/reactor-multiphysics-control/</loc></url>
 </urlset>
